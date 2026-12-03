@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>INSIGHT | Desenvolvimento Web</title>
+  <meta name="description" content="Sites, lojas virtuais e sistemas web sob medida. Peça seu orçamento pelo WhatsApp.">
+  <link rel="icon" href="img/simbolo.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:wght@600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progresso" id="progresso"></div>
+  <div class="brilho" id="brilho"></div>
+
+  <!-- ============ TOPO ============ -->
+  <header class="topo" id="topo">
+    <a class="marca" href="#inicio"><img src="img/logo-completo.png" alt="INSIGHT Desenvolvimento Web"></a>
+    <nav class="menu">
+      <a href="#servicos">Serviços</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#processo">Como funciona</a>
+      <a href="#orcamento">Orçamento</a>
+      <a href="#faq">Dúvidas</a>
+    </nav>
+    <a class="botao botao-pequeno" data-contato="whatsapp" target="_blank" rel="noopener" href="#contato">Falar no WhatsApp</a>
+  </header>
+
+  <main>
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="inicio">
+      <div class="grade-fundo" aria-hidden="true"></div>
+      <!-- Formas inclinadas do logo; o script move elas com o mouse -->
+      <span class="forma f1" data-prof="30" aria-hidden="true"></span>
+      <span class="forma f2" data-prof="-45" aria-hidden="true"></span>
+
+      <div class="hero-texto">
+        <h1>Seu negócio visto, lembrado e escolhido.</h1>
+        <p class="digitando">Criamos <strong id="digitado"></strong><span class="cursor"></span></p>
+        <p class="hero-sub">Sites rápidos, bonitos e feitos para gerar contatos. Do rascunho ao site no ar, a gente cuida de tudo.</p>
+        <div class="hero-botoes">
+          <a class="botao" href="#orcamento">Montar meu orçamento</a>
+          <a class="botao botao-vazio" href="#projetos">Ver exemplos</a>
+        </div>
+      </div>
+
+      <!-- Janela de navegador animada (só CSS) -->
+      <div class="janela" aria-hidden="true">
+        <div class="janela-barra"><i></i><i></i><i></i><span>suaempresa.com.br</span></div>
+        <div class="janela-corpo">
+          <div class="linha l1"></div><div class="linha l2"></div><div class="linha l3"></div>
+          <div class="mini-botao"></div>
+          <div class="grafico"><b></b><b></b><b></b><b></b><b></b><b></b></div>
+        </div>
+        <div class="aviso">Novo pedido de orçamento</div>
+      </div>
+    </section>
+
+    <!-- Faixa de palavras -->
+    <div class="faixa" aria-hidden="true"><div class="faixa-trilho" id="trilho">
+      <span>Sites</span><span>Lojas virtuais</span><span>Landing pages</span><span>Sistemas</span><span>SEO</span><span>Design</span>
+    </div></div>
+
+    <!-- ============ SERVIÇOS (grade assimétrica) ============ -->
+    <section class="secao" id="servicos">
+      <h2 class="revelar">O que a INSIGHT entrega</h2>
+      <p class="secao-sub revelar">Passe o mouse nos blocos. Cada projeto é feito sob medida para o seu negócio.</p>
+      <div class="bento">
+        <!-- Para editar: mude o <h3> e o <p>. Para criar outro, copie um <article> inteiro. -->
+        <article class="cartao grande revelar">
+          <h3>Sites institucionais</h3>
+          <p>Apresente sua empresa com um site rápido, bonito e que funciona em qualquer tela, do celular ao computador.</p>
+        </article>
+        <article class="cartao revelar"><h3>Landing pages</h3><p>Uma página, uma ação: pedir orçamento, comprar ou agendar.</p></article>
+        <article class="cartao revelar"><h3>Lojas virtuais</h3><p>Catálogo, carrinho e pagamento para vender o dia todo.</p></article>
+        <article class="cartao revelar"><h3>Sistemas sob medida</h3><p>Painéis e cadastros no lugar de planilhas bagunçadas.</p></article>
+        <article class="cartao largo revelar"><h3>Redesign, manutenção e outros projetos</h3><p>Site antigo ou lento? Atualizamos o visual e damos suporte. Tem uma ideia diferente? Conte pelo WhatsApp.</p></article>
+      </div>
+    </section>
+
+    <!-- ============ PROJETOS (exemplos ilustrativos) ============ -->
+    <section class="secao" id="projetos">
+      <h2 class="revelar">Exemplos de projetos</h2>
+      <p class="secao-sub revelar">Modelos ilustrativos do que podemos criar. Troque pelos seus trabalhos reais quando tiver.</p>
+      <div class="vitrine">
+        <!-- EDITE: troque o título e a descrição. Quando tiver prints reais, coloque <img> dentro de .tela -->
+        <figure class="projeto revelar"><div class="tela t1"><i></i><i></i><i></i></div><figcaption><strong>Site de clínica</strong><span>Exemplo ilustrativo</span></figcaption></figure>
+        <figure class="projeto revelar"><div class="tela t2"><i></i><i></i><i></i></div><figcaption><strong>Loja de roupas</strong><span>Exemplo ilustrativo</span></figcaption></figure>
+        <figure class="projeto revelar"><div class="tela t3"><i></i><i></i><i></i></div><figcaption><strong>Landing page de curso</strong><span>Exemplo ilustrativo</span></figcaption></figure>
+      </div>
+    </section>
+
+    <!-- ============ PROCESSO ============ -->
+    <section class="secao" id="processo">
+      <h2 class="revelar">Do primeiro contato ao site no ar</h2>
+      <ol class="passos" id="passos">
+        <li class="revelar"><span>1</span><h3>Conversa</h3><p>Você conta o que precisa e quem quer alcançar.</p></li>
+        <li class="revelar"><span>2</span><h3>Proposta</h3><p>Enviamos escopo, prazo e valor, sem surpresas.</p></li>
+        <li class="revelar"><span>3</span><h3>Desenvolvimento</h3><p>Você acompanha e aprova cada etapa.</p></li>
+        <li class="revelar"><span>4</span><h3>Entrega e suporte</h3><p>Site no ar e ajuda depois da publicação.</p></li>
+      </ol>
+    </section>
+
+    <!-- ============ ORÇAMENTO ============ -->
+    <section class="secao" id="orcamento">
+      <h2 class="revelar">Monte seu orçamento</h2>
+      <p class="secao-sub revelar">Marque o que você precisa. A estimativa aparece na hora e o pedido segue pronto para o WhatsApp.</p>
+      <div class="simulador revelar">
+        <div class="opcoes">
+          <!-- EDITE OS PREÇOS: mude o número em data-preco (valor "a partir de", em reais) -->
+          <label class="opcao"><input type="checkbox" data-preco="800"  data-nome="Site institucional"><span>Site institucional</span><em>a partir de R$ 800</em></label>
+          <label class="opcao"><input type="checkbox" data-preco="500"  data-nome="Landing page"><span>Landing page</span><em>a partir de R$ 500</em></label>
+          <label class="opcao"><input type="checkbox" data-preco="1500" data-nome="Loja virtual"><span>Loja virtual</span><em>a partir de R$ 1.500</em></label>
+          <label class="opcao"><input type="checkbox" data-preco="2000" data-nome="Sistema sob medida"><span>Sistema sob medida</span><em>a partir de R$ 2.000</em></label>
+          <label class="opcao"><input type="checkbox" data-preco="300"  data-nome="Redesign / manutenção"><span>Redesign / manutenção</span><em>a partir de R$ 300</em></label>
+        </div>
+        <div class="resumo">
+          <p>Estimativa inicial</p>
+          <strong id="total">R$ 0</strong>
+          <small>Valor aproximado. O orçamento final depende do que você precisa.</small>
+          <input type="text" id="nome" placeholder="Seu nome" autocomplete="name">
+          <button class="botao" id="enviar" type="button">Enviar pelo WhatsApp</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ DÚVIDAS (abre e fecha sem JavaScript) ============ -->
+    <section class="secao estreita" id="faq">
+      <h2 class="revelar">Dúvidas frequentes</h2>
+      <!-- EDITE: ajuste as respostas para o que você realmente pratica -->
+      <details class="revelar"><summary>Quanto tempo leva para ficar pronto?</summary><p>Depende do projeto. Uma landing page costuma ser mais rápida que uma loja virtual. Informamos o prazo na proposta.</p></details>
+      <details class="revelar"><summary>O site funciona no celular?</summary><p>Sim. Todos os sites são feitos para se adaptar a celular, tablet e computador.</p></details>
+      <details class="revelar"><summary>Posso pedir alterações depois?</summary><p>Pode. Combinamos o suporte e as atualizações durante a proposta.</p></details>
+      <details class="revelar"><summary>Como funciona o pagamento?</summary><p>Combinamos a forma e as etapas de pagamento na proposta, antes de começar.</p></details>
+    </section>
+
+    <!-- ============ CONTATO ============ -->
+    <section class="chamada" id="contato">
+      <h2 class="revelar">Vamos tirar sua ideia do papel?</h2>
+      <p class="revelar">Escolha o canal que for melhor para você.</p>
+      <div class="contatos revelar">
+        <a class="botao botao-escuro" data-contato="whatsapp" target="_blank" rel="noopener">WhatsApp</a>
+        <a class="botao botao-escuro" data-contato="email">E-mail: <span data-texto="email"></span></a>
+        <a class="botao botao-escuro" data-contato="instagram" target="_blank" rel="noopener">Instagram: <span data-texto="instagram"></span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <img src="img/logo-completo.png" alt="INSIGHT" width="150">
+    <p>&copy; <span id="ano"></span> INSIGHT Desenvolvimento Web. Todos os direitos reservados.</p>
+  </footer>
+
+  <!-- Botão flutuante do WhatsApp -->
+  <a class="zap" data-contato="whatsapp" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+    <svg viewBox="0 0 24 24" width="28" height="28" fill="currentColor"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4v-4H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
